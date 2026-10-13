@@ -50,7 +50,8 @@ Dense(38, Softmax)
 |--------|-------|
 | Training Accuracy | 97.2% |
 | Validation Accuracy | 94.1% |
-| Test Accuracy | ~94% |
+
+Validation accuracy is top-1 on a 20% split of PlantVillage made with a fixed seed. There is no separate held-out test set. PlantVillage leaves are photographed one at a time against a plain background, so this is accuracy on lab photographs, not on photographs taken in a field.
 
 ## Project Structure
 
@@ -82,7 +83,7 @@ crop-disease-classifier/
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/crop-disease-classifier.git
+git clone https://github.com/rahul25012003/crop-disease-classifier.git
 cd crop-disease-classifier
 ```
 
